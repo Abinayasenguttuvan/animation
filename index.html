@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+</head>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body,html{
+    overflow-x: hidden;
+    overflow-y: auto;
+} 
+.page{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 25px;
+    background-color: black;
+    perspective: 1000px;
+    
+    
+}
+.page>.card1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 290px;
+    background-color: rgb(96, 173, 114);
+    border-radius: 10px;
+     grid-area: 2/2/-2/-4;
+     
+}
+.page>.card1:hover{
+transform: scale(1.2);
+transition: 1s;
+}
+.page>.card1>img{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 20px;
+    width: 200px;
+    height:300px;
+    border-radius: 10px;
+    object-fit: cover;
+   
+}
+.page>.card1>h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -100px;
+    color: rgb(214, 233, 42);
+
+}
+.page>.card1>p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(235, 244, 244);
+    margin-left: 20px;
+    padding: 20px;
+}
+
+.page>.card2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 290px;
+    border: 0px;
+    border-radius: 10px;
+    margin-top: 0px;
+    
+     grid-area: 2/3/-2/-3;
+     box-shadow:  5px 5px 10px rgba(236, 11, 150, 0.959),       
+    -5px -5px 10px rgb(145, 255, 0),     
+    5px -5px 10px rgb(231, 235, 14),     
+    -5px 5px 10px;
+      transform-style: preserve-3d;
+      transform: rotateY(30deg);
+  
+   
+   
+     
+}
+.page>.card2:hover{
+ transform:  rotateY(180deg);
+transition: 1s;
+}
+
+
+.page>.card2>img{
+   
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 0px;
+    width: 220px;
+    height: 296px;
+    border-radius: 10px;
+      object-fit: cover;
+}
+.page>.card2:hover>p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(235, 244, 244);
+    margin-left: 20px;
+    padding: 20px;
+}
+
+   
+.page>.card3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 290px;
+    background-color: rgb(97, 243, 187);
+    border-radius: 10px;
+    grid-area:2/4/-2/-2 ;
+}
+.page>.card3:hover{
+transform: scale(1.2);
+transition: 1s;
+}
+
+.page>.card3>img{
+    width: 200px;
+    height:266px;
+    border-radius: 10px; 
+    margin-top: -20px; 
+      object-fit: cover; 
+}
+.page>.card3>h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -100px;
+    color: rgb(5, 3, 24);
+
+}
+.page>.card3>h2:hover{
+    color: rgb(255, 0, 106);
+    animation: topbottom 2s linear alternate ;
+    
+} 
+@keyframes topbottom{
+    0%{
+        transform: scale(.5) rotate(180deg);
+    }
+
+
+}
+@media(max-width:769px){
+    .page{
+    width: 100vw;
+    height: 250vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 25px;
+    background-color: rgb(66, 194, 162);
+    perspective: 1000px;
+    
+    
+}
+.page>.card1{
+    grid-area:1/3/-3/-3 ;
+    margin-top: 60px;
+}
+.page>.card2{
+    margin-top: 20px;
+}
+.page>.card3{
+    grid-area: 3/3/-1/-3;
+    margin-top: 20px;
+}
+
+}
+
+   @media (max-width: 426px) {
+    .page {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        
+        
+    }
+    .page>.card1,.card2,.card3{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1px 0px 8px 1px;
+        margin-top: -300px;
+        
+    }
+    .page>.card3>h2{
+        font-size: 20px;
+    }
+    .page>.card1>p{
+        font-size: 12px;
+        font-weight: bolder;
+    }
+    .page>.card1>img{
+        margin-top: -px;
+    }
+     
+} 
+   
+</style>
+<body>
+    <div class="page">
+        <div class="card1">
+            <img src="https://i.pinimg.com/736x/14/86/86/148686b4a830e06d8089db5cb1e521f4.jpg" alt="image">
+            <h2>Flower 1</h2>
+            <p>Lorem ipsum dolor sit,<br>
+           amet consectetur adipisicing elit. Soluta, </P>
+        </div>
+        <div class="card2">
+            <img src="https://thumbs.dreamstime.com/b/spring-flowers-blue-crocuses-drops-water-backgro-background-tracks-rain-113784722.jpg" alt="image">
+            <h2>Flower 2</h2>
+            <p>Lorem ipsum dolor sit,<br>
+           amet consectetur adipisicing elit. Soluta, </P>
+        </div>
+        <div class="card3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoecEpTo29bKSCSrbTxAlGUWP_khdmlkEjzw&s" alt="image">
+            <h2>Flower 3</h2>
+            <p>Lorem ipsum dolor sit,<br>
+           amet consectetur adipisicing elit. Soluta, </P>
+        </div>
+    </div>
+</body>
+</html>
